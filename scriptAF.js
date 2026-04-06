@@ -48,3 +48,13 @@ fotos.forEach((foto, indice) =>{
     };
 });
 });
+
+document.addEventListener('keydown', (evento) =>{
+    if(evento.key === 'Escape'){
+      voltar.click();
+    } if(evento.key === 'ArrowRight'){
+       proximo.click(); 
+    } if(evento.key === 'ArrowLeft'){
+        anterior.click();
+    }
+});
