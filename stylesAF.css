@@ -28,6 +28,7 @@ h1 {
     object-fit: cover;
     position: relative;
     z-index: 1;
+
 }
 
 .imagem-grande{
@@ -74,6 +75,11 @@ h1 {
     transform: translateY(-50%);
 }
 
+.anterior:hover, .proximo:hover{
+    background-color: rgba(77, 77, 77, 0.212);
+    color: rgba(255, 255, 255, 0.527);
+}
+
 .proximo{
     position: absolute;
     z-index: 10;
@@ -97,4 +103,91 @@ h1 {
     z-index: 10;
     top: 40px;
     right: 40px;
+}
+
+.voltar:hover{
+    background-color: rgba(117, 83, 83, 0.24);
+}
+
+.voltar::after{
+    content: "Voltar";
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    color: white;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.voltar:hover::after{
+    opacity: 1;
+    visibility: visible;
+}
+
+#aleatorio{
+    /* position: relative; */
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #1a9ba0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    mask-image: url(./svg/random-svgrepo-com.svg);
+    -webkit-mask-image: url(./svg/random-svgrepo-com.svg);
+    mask-repeat: no-repeat;
+    -webkit-mask-repeat: no-repeat;
+    width: 45px;
+    height: 45px;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+}
+
+#aleatorio:hover{
+    background-color: rgb(21, 21, 163);
+}
+
+.espaco-random{
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 50%;
+    background-color: rgb(21, 21, 163);
+    border-radius: 50%;
+}
+.espaco-random:hover{
+    background-color: #1a9ba0;
+}
+
+.espaco-random::after{
+    content: "Abrir Imagem Aleatória";
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-30%);
+    font-size: 12px;
+    color: white;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 5px;
+    align-items: center;
+
+}
+.espaco-random:hover::after{
+    opacity: 1;
+    visibility: visible;
+
 }
